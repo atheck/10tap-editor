@@ -1,3 +1,4 @@
+// biome-ignore lint/nursery/noRestrictedDependencies: May not be supported by Hermes.
 import cloneDeep from "lodash/cloneDeep";
 import { type RefObject, useEffect, useMemo, useRef } from "react";
 import { Platform } from "react-native";
@@ -124,7 +125,6 @@ const useEditorBridge = (options?: {
 			message.id = Math.random().toString(36).slice(7);
 		}
 
-		// eslint-disable-next-line unicorn/require-post-message-target-origin
 		webviewRef.current.postMessage(JSON.stringify(message));
 	};
 
@@ -186,7 +186,7 @@ const useEditorBridge = (options?: {
 
 		const webviewRefCast = webviewRef as RefObject<WebView>;
 
-		// eslint-disable-next-line @typescript-eslint/no-unsafe-return
+		// biome-ignore lint/nursery/noUnsafeReturn: Generic code.
 		return Object.assign(
 			acc,
 			// eslint-disable-next-line react/refs -- extendEditorInstance implementations only read `.current` lazily inside closures, not during this render call

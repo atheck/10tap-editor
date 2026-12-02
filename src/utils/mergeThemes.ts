@@ -1,3 +1,4 @@
+// biome-ignore lint/nursery/noRestrictedDependencies: No alternative right now.
 import merge from "lodash/merge";
 import type { RecursivePartial } from "../RichText";
 import type { EditorTheme } from "../types";

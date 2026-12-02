@@ -72,7 +72,7 @@ function EditorStickToKeyboardExample(): JSX.Element {
 	return (
 		<SafeAreaView style={exampleStyles.fullScreen} ref={tapRef}>
 			<ScrollView
-				automaticallyAdjustKeyboardInsets={true}
+				automaticallyAdjustKeyboardInsets
 				ref={messagesScrollViewRef}
 				contentContainerStyle={exampleStyles.scrollContent}
 			>

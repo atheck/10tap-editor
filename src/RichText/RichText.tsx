@@ -133,7 +133,7 @@ function RichText({ editor, onMessage, exclusivelyUseCustomOnMessage = true, ...
 				source={source}
 				injectedJavaScript={injectedJavaScript}
 				injectedJavaScriptBeforeContentLoaded={getInjectedJSBeforeContentLoad(editor)}
-				hideKeyboardAccessoryView={true}
+				hideKeyboardAccessoryView
 				onMessage={onWebviewMessage}
 				ref={webviewRef}
 				webviewDebuggingEnabled={__DEV__}

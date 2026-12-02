@@ -24,7 +24,9 @@ export default [
 	{
 		rules: {
 			"unicorn/consistent-boolean-name": "off",
-			"@typescript-eslint/no-unsafe-type-assertion": "off",
+			// Bug: RangeError: Maximum call stack size exceeded
+			"@typescript-eslint/no-unsafe-class-instance-assignment": "off",
+			"@typescript-eslint/no-unsafe-return": "off",
 		},
 	},
 ];

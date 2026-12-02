@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
   "extends": [
     "eslint-config-heck/biomeJsTs",
-    "eslint-config-heck/biomeJson"
+    "eslint-config-heck/biomeJson",
+    "eslint-config-heck/biomeReactNative"
   ],
   "files": {
     "includes": [
@@ -20,13 +21,8 @@
         "noSvgWithoutTitle": "off"
       },
       "nursery": {
-        "noMisleadingReturnType": "off",
-        "noReactNativeDeepImports": "error",
-        "noReactNativeLiteralColors": "error",
-        "noReactNativeRawText": "error",
-        "noRestrictedDependencies": "off",
         "noUnsafeTypeAssertion": "off",
-        "useReactNativePlatformComponents": "error"
+        "useConsistentBooleanName": "off"
       }
     }
   },

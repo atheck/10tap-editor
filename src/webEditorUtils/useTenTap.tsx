@@ -1,5 +1,6 @@
 import type { Editor } from "@tiptap/core";
 import { useEditor } from "@tiptap/react";
+// biome-ignore lint/nursery/noRestrictedDependencies: No alternative right now.
 import debounce from "lodash/debounce";
 import { useEffect, useMemo } from "react";
 import type { BridgeExtension } from "../bridges/base";
@@ -30,7 +31,7 @@ interface UseTenTapArgs {
 }
 
 const sendMessage = (message: EditorMessage): void => {
-	// eslint-disable-next-line unicorn/require-post-message-target-origin, unicorn/no-optional-chaining-on-undeclared-variable
+	// eslint-disable-next-line unicorn/no-optional-chaining-on-undeclared-variable
 	window.ReactNativeWebView?.postMessage(JSON.stringify(message));
 };
 
@@ -45,7 +46,7 @@ function filterExists<TItem>(object: TItem): object is NonNullable<TItem> {
 const useTenTap = (options?: UseTenTapArgs): ReturnType<typeof useEditor> => {
 	const { tiptapOptions = {}, bridges = [] } = options ?? {};
 	const extensionConfigs = useMemo<Record<string, { optionsConfig: unknown; extendConfig: unknown }>>(
-		// eslint-disable-next-line @typescript-eslint/no-unsafe-return
+		// biome-ignore lint/nursery/noUnsafeReturn: We are parsing JSON.
 		() => JSON.parse(window.bridgeExtensionConfigMap ?? "{}"),
 		[],
 	);
@@ -86,7 +87,6 @@ const useTenTap = (options?: UseTenTapArgs): ReturnType<typeof useEditor> => {
 				return acc;
 			}
 
-			// eslint-disable-next-line @typescript-eslint/no-unsafe-return
 			return Object.assign(acc, ext.extendEditorState(tiptapEditor));
 		}, payload) as BridgeState;
 

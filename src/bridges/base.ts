@@ -47,7 +47,7 @@ class BridgeExtension<TState = any, TEditorInstance = any, TMessage = any, TConf
 		extendConfig,
 	}: CreateTenTapBridgeArgs<TState, TEditorInstance, TMessage, TConfig>) {
 		if (tiptapExtension) {
-			// eslint-disable-next-line @typescript-eslint/no-unsafe-return, @typescript-eslint/no-unsafe-member-access
+			// eslint-disable-next-line @typescript-eslint/no-unsafe-member-access
 			this.name = Array.isArray(tiptapExtension) ? tiptapExtension.map((ext) => ext.name).join("+") : tiptapExtension.name;
 		} else {
 			this.name = forceName;
@@ -68,7 +68,6 @@ class BridgeExtension<TState = any, TEditorInstance = any, TMessage = any, TConf
 	// the values for each extension
 	public clone(): BridgeExtension<TState, TEditorInstance, TMessage, TConfig> {
 		return new BridgeExtension<TState, TEditorInstance, TMessage, TConfig>({
-			// eslint-disable-next-line @typescript-eslint/no-misused-spread
 			...this,
 			forceName: this.name,
 		});

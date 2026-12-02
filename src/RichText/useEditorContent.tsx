@@ -1,3 +1,4 @@
+// biome-ignore lint/nursery/noRestrictedDependencies: No alternative right now.
 import debounce from "lodash/debounce";
 import { useEffect, useState } from "react";
 import type { EditorContentType } from "../bridges/core";

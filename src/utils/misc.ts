@@ -7,8 +7,9 @@ const isExpo = (): boolean => {
 	// Attempt to require the Expo Constants module
 	try {
 		/* eslint-disable @typescript-eslint/no-unsafe-assignment */
-		// biome-ignore lint/correctness/noUndeclaredDependencies: optional peer dependency, detected at runtime
-		// biome-ignore lint/style/noCommonJs: dynamic require needed for optional expo detection
+		// biome-ignore lint/correctness/noUndeclaredDependencies: Optional peer dependency, detected at runtime.
+		// biome-ignore lint/style/noCommonJs: Dynamic require needed for optional expo detection.
+		// biome-ignore lint/nursery/useTopLevelRequire: Dynamic require needed for optional expo detection.
 		const ExpoConstants = require("expo-constants");
 		/* eslint-enable @typescript-eslint/no-unsafe-assignment */
 
