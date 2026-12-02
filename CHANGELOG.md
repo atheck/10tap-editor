@@ -1,3 +1,10 @@
+## [1.3.5](https://github.com/atheck/10tap-editor/compare/v1.3.4...v1.3.5) (2026-12-02)
+
+
+### Bug Fixes
+
+* update deps only ([324059c](https://github.com/atheck/10tap-editor/commit/324059c410226e065b6042a99be25b15dc617607))
+
 ## [1.3.4](https://github.com/atheck/10tap-editor/compare/v1.3.3...v1.3.4) (2026-10-19)
 
 
